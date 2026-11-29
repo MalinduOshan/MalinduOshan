@@ -1,0 +1,93 @@
+<svg width="680" height="360" viewBox="0 0 680 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="680" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+    <linearGradient id="accentGlow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0.04" />
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1E293B" stroke-width="0.6" stroke-opacity="0.5" />
+    </pattern>
+  </defs>
+
+  
+  <rect width="680" height="360" rx="16" fill="url(#bgGrad)" />
+  <rect width="680" height="360" rx="16" fill="url(#grid)" />
+  <rect x="0.75" y="0.75" width="678.5" height="358.5" rx="15.25" stroke="#1E293B" stroke-width="1.5" />
+
+  
+  <rect x="28" y="24" width="182" height="26" rx="13" fill="#0F172A" stroke="#10B981" stroke-opacity="0.45" stroke-width="1" />
+  <circle cx="43" cy="37" r="4" fill="#10B981" />
+  <text x="55" y="41" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2">06 // SOC OPERATIONS</text>
+
+  
+  <text x="28" y="88" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="30" font-weight="800" letter-spacing="-0.5">SOC-Analyst HomeLab</text>
+  <text x="28" y="113" fill="#10B981" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.4">SIEM TELEMETRY &amp; INCIDENT RESPONSE</text>
+
+  
+  <text x="28" y="146" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="13.5">
+    <tspan x="28" dy="0">End-to-end Tier-1 SOC lab featuring Wazuh SIEM deployment,</tspan>
+    <tspan x="28" dy="20">Windows/Sysmon log correlation, RDP brute-force detection,</tspan>
+    <tspan x="28" dy="20">MITRE ATT&amp;CK mapping, and structured incident reports.</tspan>
+  </text>
+
+  
+  <rect x="28" y="226" width="256" height="30" rx="8" fill="#064E3B" fill-opacity="0.35" stroke="#10B981" stroke-opacity="0.4" stroke-width="1" />
+  <text x="42" y="245" fill="#6EE7B7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.8">🛡️ 5 INCIDENT REPORTS • MITRE T1110</text>
+
+  
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#CBD5E1">
+    <rect x="28" y="282" width="84" height="28" rx="6" fill="#1E293B" stroke="#334155" stroke-width="1" />
+    <text x="70" y="300" text-anchor="middle">Wazuh SIEM</text>
+
+    <rect x="120" y="282" width="64" height="28" rx="6" fill="#1E293B" stroke="#334155" stroke-width="1" />
+    <text x="152" y="300" text-anchor="middle">Sysmon</text>
+
+    <rect x="192" y="282" width="88" height="28" rx="6" fill="#1E293B" stroke="#334155" stroke-width="1" />
+    <text x="236" y="300" text-anchor="middle">Kali Linux</text>
+
+    <rect x="288" y="282" width="102" height="28" rx="6" fill="#1E293B" stroke="#334155" stroke-width="1" />
+    <text x="339" y="300" text-anchor="middle">MITRE ATT&amp;CK</text>
+  </g>
+
+  
+  <rect x="424" y="28" width="228" height="284" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.5" />
+  
+  
+  <rect x="440" y="44" width="196" height="26" rx="6" fill="#1E293B" />
+  <circle cx="453" cy="57" r="3.5" fill="#EF4444" />
+  <circle cx="464" cy="57" r="3.5" fill="#F59E0B" />
+  <circle cx="475" cy="57" r="3.5" fill="#10B981" />
+  <text x="548" y="61" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700">WAZUH SIEM // LIVE</text>
+
+  
+  <rect x="440" y="82" width="196" height="54" rx="8" fill="#450A0A" fill-opacity="0.55" stroke="#EF4444" stroke-opacity="0.6" stroke-width="1" />
+  <text x="452" y="101" fill="#FCA5A5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700">ALERT // RULE ID 60122</text>
+  <text x="452" y="117" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="11.5" font-weight="700">RDP Brute-Force (4625)</text>
+  <rect x="576" y="92" width="50" height="16" rx="4" fill="#DC2626" />
+  <text x="601" y="103" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, monospace" font-size="8.5" font-weight="700">TRIAGED</text>
+
+  
+  <rect x="440" y="146" width="196" height="44" rx="8" fill="#1E293B" fill-opacity="0.65" stroke="#334155" stroke-width="0.8" />
+  <text x="452" y="164" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5">ENDPOINT AGENT 001</text>
+  <text x="452" y="180" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="11" font-weight="700">WIN-ENDPOINT-01</text>
+  <rect x="574" y="160" width="52" height="18" rx="4" fill="#065F46" />
+  <text x="600" y="172" text-anchor="middle" fill="#34D399" font-family="ui-monospace, monospace" font-size="9" font-weight="700">ACTIVE</text>
+
+  
+  <rect x="440" y="198" width="196" height="44" rx="8" fill="#1E293B" fill-opacity="0.65" stroke="#334155" stroke-width="0.8" />
+  <text x="452" y="216" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5">SOURCE IOC // NTLM</text>
+  <text x="452" y="232" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="11" font-weight="700">10.0.2.15 → :3389</text>
+  <rect x="574" y="212" width="52" height="18" rx="4" fill="#991B1B" />
+  <text x="600" y="224" text-anchor="middle" fill="#FCA5A5" font-family="ui-monospace, monospace" font-size="9" font-weight="700">BLOCKED</text>
+
+  
+  <rect x="440" y="250" width="196" height="46" rx="8" fill="#1E293B" fill-opacity="0.65" stroke="#334155" stroke-width="0.8" />
+  <text x="452" y="268" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5">INVESTIGATION SERIES</text>
+  <text x="452" y="284" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="11" font-weight="700">Reports 01 – 05</text>
+  <rect x="574" y="264" width="52" height="18" rx="4" fill="#0F766E" />
+  <text x="600" y="276" text-anchor="middle" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="9" font-weight="700">CLOSED</text>
+</svg>
