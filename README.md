@@ -82,12 +82,16 @@ Feel free to connect on [LinkedIn](https://www.linkedin.com/in/malindu-oshan-b6a
 </td>
 </tr>
 <tr>
-<td colspan="2" align="center" valign="top">
-<a href="https://malinduoshan.github.io/Malindu/#modalVehicAlertDemo" target="_blank"><img src="assets/vehicalert.svg" width="60%" alt="VehicAlert — Vehicle Document Expiry Reminder App"></a>
-<p align="center">
+<td width="50%" valign="top">
+<a href="https://malinduoshan.github.io/Malindu/#modalVehicAlertDemo" target="_blank"><img src="assets/vehicalert.svg" width="100%" alt="VehicAlert — Vehicle Document Expiry Reminder App"></a>
+<p align="right">
   <a href="https://malinduoshan.github.io/Malindu/#modalVehicAlertDemo" target="_blank"><b>Watch Demo</b></a> &nbsp;•&nbsp; 
   <a href="https://github.com/MalinduOshan/VehicAlert"><b>Explore Repository ↗</b></a>
 </p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/MalinduOshan/SOC-Analyst-HomeLab"><img src="assets/soc-homelab.svg" width="100%" alt="SOC-Analyst HomeLab — SIEM Telemetry & Incident Response"></a>
+<p align="right"><a href="https://github.com/MalinduOshan/SOC-Analyst-HomeLab"><b>Explore Repository ↗</b></a></p>
 </td>
 </tr>
 </table>
