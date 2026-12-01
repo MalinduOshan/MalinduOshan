@@ -19,26 +19,37 @@
 <details>
 <summary><b>About me</b> — readable text version</summary>
 
-Final-year **Bachelor of Information Technology (BIT)** undergraduate at the **University of Moratuwa**, bridging scalable full-stack software development with defensive cybersecurity and network operations.
+Final-year **Bachelor of Information Technology (BIT)** undergraduate at the **University of Moratuwa**, bridging full-stack software development with defensive cybersecurity and network operations.
 
-Rather than treating software engineering and security as separate silos, I build secure, high-performance web applications while applying core principles of network defense, vulnerability assessment, and threat detection. In addition to academic coursework and projects, I operate an active freelance solutions service on Fiverr, delivering technical solutions to international clients with an emphasis on production-ready quality and clear communication.
+I am passionate about building secure, scalable web applications while applying cybersecurity principles such as network defense, threat monitoring, vulnerability assessment, and incident response. My technical background combines software engineering, networking, and defensive security, allowing me to approach technology from both development and security perspectives.
+
+Alongside my academic work and projects, I provide freelance technical solutions to international clients through Fiverr, focusing on practical problem-solving, production-ready quality, and clear communication.
 
 ### Core technical competencies
 
-- **Cybersecurity &amp; SOC:** Threat monitoring, incident handling, network defense, vulnerability assessment, SIEM principles, packet analysis with Wireshark
-- **Software engineering:** Modern web applications with Next.js, React, Node.js, and Python; secure REST APIs; PostgreSQL, MongoDB, and Firebase
-- **Networking &amp; infrastructure:** Enterprise routing and switching, TCP/IP, ACLs, Linux system administration, Cisco Packet Tracer
+- **Cybersecurity & SOC:** Threat Monitoring, Incident Response Fundamentals, Network Defense, Vulnerability Assessment, SIEM Principles, Wireshark Packet Analysis
+- **Software Engineering:** Next.js, React, Node.js, Python, Secure REST APIs
+- **Databases:** PostgreSQL, MongoDB, Firebase
+- **Networking & Infrastructure:** Enterprise Routing & Switching, TCP/IP, ACLs, Linux Fundamentals, Cisco Packet Tracer
 
 ### Key credentials
 
-- **Cisco CyberOps Associate** — Cisco Networking Academy (issued November 2025)
-- **CCNA: Enterprise Networking, Security, and Automation** — Cisco Networking Academy (issued November 2025)
+- **Cisco CyberOps Associate** — Cisco Networking Academy (Course Completion)
+- **CCNA: Enterprise Networking, Security, and Automation** — Cisco Networking Academy (Course Completion)
+- **CCNA: Introduction to Networks** — Cisco Networking Academy
+- **CCNA Routing and Switching** — Cisco Networking Academy
+- **Introduction to Cybersecurity** — Cisco Networking Academy
 - **(ISC)² Candidate** — ISC2
-- **Bachelor of Information Technology (BIT)** — University of Moratuwa (reading)
+- **Bachelor of Information Technology (BIT)** — University of Moratuwa (Reading)
 
-### Career objective &amp; availability
+### Projects & achievements
 
-Completing final degree requirements in late 2026. Actively seeking **Junior Software Engineer, Associate Cybersecurity Analyst, or SOC Analyst** opportunities starting December 2026.
+- **PhishGuard:** Mobile-Based Phishing Detection and Cybersecurity Awareness Application
+- **SecLeaf Q4 Operations CTF 2026:** Team Key & Cipher — Ranked 95th out of 391 teams
+
+### Career objective & availability
+
+Completing final degree requirements in late 2026. Actively seeking **SOC Analyst (Tier 1), Junior Security Analyst, Associate Cybersecurity Analyst, or Junior Software Engineer** opportunities starting December 2026.
 
 ### Work preferences
 
