@@ -84,8 +84,11 @@ Feel free to connect on [LinkedIn](https://www.linkedin.com/in/malindu-oshan-b6a
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/malinduoshan/smartbiz-pos-erp"><img src="assets/smartbiz.svg" width="100%" alt="SmartBiz POS and ERP System"></a>
-<p align="right"><a href="https://github.com/malinduoshan/smartbiz-pos-erp"><b>Explore Repository ↗</b></a></p>
+<a href="https://malinduoshan.github.io/Malindu/#modalSmartBiz" target="_blank"><img src="assets/smartbiz.svg" width="100%" alt="SmartBiz POS and ERP System"></a>
+<p align="right">
+  <a href="https://malinduoshan.github.io/Malindu/#modalSmartBiz" target="_blank"><b>Watch Demo</b></a> &nbsp;•&nbsp; 
+  <a href="https://github.com/malinduoshan/smartbiz-pos-erp"><b>Explore Repository ↗</b></a>
+</p>
 </td>
 <td width="50%" valign="top">
 <a href="https://pysiolinkclinic.vercel.app/"><img src="assets/pysiolink.svg" width="100%" alt="PYSIOLINK — Live Clinic Web Portal"></a>
