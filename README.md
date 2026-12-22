@@ -87,7 +87,7 @@ Feel free to connect on [LinkedIn](https://www.linkedin.com/in/malindu-oshan-b6a
 <a href="https://malinduoshan.github.io/Malindu/#modalSmartBiz" target="_blank"><img src="assets/smartbiz.svg" width="100%" alt="SmartBiz POS and ERP System"></a>
 <p align="right">
   <a href="https://malinduoshan.github.io/Malindu/#modalSmartBiz" target="_blank"><b>Watch Demo</b></a> &nbsp;•&nbsp; 
-  <a href="https://github.com/malinduoshan/smartbiz-pos-erp"><b>Explore Repository ↗</b></a>
+  <a href="https://malinduoshan.gumroad.com/l/uassqw" target="_blank"><b>Get Source Code ↗</b></a>
 </p>
 </td>
 <td width="50%" valign="top">
